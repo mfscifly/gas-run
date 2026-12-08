@@ -18,7 +18,7 @@ const CA_PRICE_UPDATED = "2026-10-01";
 // formulations, from pswrgvwall.xls sheet "Data 3". EIA only breaks out a
 // handful of states weekly, so states it does not cover fall back to their
 // PADD region, noted per entry.
-const US_PRICE_UPDATED = "2026-11-30";
+const US_PRICE_UPDATED = "2026-12-07";
 
 export const CA_MARKET_PRICES: Record<CaMarket, CaMarketPriceDefault> = {
   Vancouver: { cadPerL: 2.069, updatedAt: CA_PRICE_UPDATED },
@@ -33,13 +33,13 @@ export const CA_MARKET_PRICES: Record<CaMarket, CaMarketPriceDefault> = {
 };
 
 export const US_STATE_PRICES: Record<UsState, UsStatePriceDefault> = {
-  WA: { usdPerGal: 4.466, updatedAt: US_PRICE_UPDATED }, // state series
-  MT: { usdPerGal: 3.362, updatedAt: US_PRICE_UPDATED }, // PADD 4 Rocky Mountain
-  ND: { usdPerGal: 3.187, updatedAt: US_PRICE_UPDATED }, // PADD 2 Midwest
-  MN: { usdPerGal: 3.252, updatedAt: US_PRICE_UPDATED }, // state series
-  MI: { usdPerGal: 3.187, updatedAt: US_PRICE_UPDATED }, // PADD 2 Midwest
-  NY: { usdPerGal: 3.795, updatedAt: US_PRICE_UPDATED }, // state series
-  VT: { usdPerGal: 3.633, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
-  NH: { usdPerGal: 3.633, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
-  ME: { usdPerGal: 3.633, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
+  WA: { usdPerGal: 4.281, updatedAt: US_PRICE_UPDATED }, // state series
+  MT: { usdPerGal: 3.260, updatedAt: US_PRICE_UPDATED }, // PADD 4 Rocky Mountain
+  ND: { usdPerGal: 3.166, updatedAt: US_PRICE_UPDATED }, // PADD 2 Midwest
+  MN: { usdPerGal: 3.181, updatedAt: US_PRICE_UPDATED }, // state series
+  MI: { usdPerGal: 3.166, updatedAt: US_PRICE_UPDATED }, // PADD 2 Midwest
+  NY: { usdPerGal: 3.677, updatedAt: US_PRICE_UPDATED }, // state series
+  VT: { usdPerGal: 3.511, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
+  NH: { usdPerGal: 3.511, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
+  ME: { usdPerGal: 3.511, updatedAt: US_PRICE_UPDATED }, // PADD 1A New England
 };
